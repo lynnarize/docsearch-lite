@@ -1,0 +1,7 @@
+Nusantara Tech Remote Work Policy
+
+All engineering and product team members may work remotely across Indonesia. Core collaboration hours are Monday through Friday from 10:00 to 16:00 WIB so teams can pair program, review pull requests, and join sprint standups without timezone friction.
+
+Outside core hours, engineers are free to choose flexible schedules as long as daily progress updates are posted in the team channel. Written communication should stay clear, concise, and documented in English.
+
+Home office support is provided once a year for ergonomic chairs, external monitors, or reliable backup internet modems. To request home office equipment, submit an expense ticket with a vendor invoice before purchasing hardware above the standard allowance.

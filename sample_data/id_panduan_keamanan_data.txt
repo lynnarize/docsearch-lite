@@ -1,0 +1,7 @@
+Panduan Keamanan Data dan Dokumen Internal
+
+Semua layanan pengolahan dokumen di lingkungan on-premise wajib menjaga kerahasiaan data pelanggan. Dokumen sensitif tidak boleh dikirim ke layanan cloud eksternal, API publik, atau model AI daring selama proses pencarian maupun pengindeksan.
+
+Saat membuat data uji atau contoh dokumen untuk pengembangan lokal, gunakan teks sintetis buatan sendiri. Dilarang keras memasukkan data pribadi asli seperti nomor identitas, alamat rumah, atau nomor rekening ke dalam repositori kode maupun log aplikasi.
+
+Pastikan ukuran berkas yang diunggah selalu dibatasi dan format karakter UTF-8 diperiksa terlebih dahulu agar berkas rusak atau berkas biner tidak mengganggu stabilitas server.

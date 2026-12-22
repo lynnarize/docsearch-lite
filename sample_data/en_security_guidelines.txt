@@ -1,0 +1,7 @@
+On-Premise Security Guidelines
+
+Nusantara Tech deploys document intelligence software inside customer private networks. Production services must run completely offline without calling external cloud APIs, third-party analytics, or hosted AI models.
+
+Secrets such as database passwords, TLS private keys, and signing tokens must never be committed to Git repositories. Always load sensitive configuration from environment variables or a local secrets manager, and keep a sanitized .env.example template in version control.
+
+Before deploying a release, engineers should run automated tests, validate maximum file upload limits, and inspect input sanitization so malformed or oversized files fail cleanly with predictable HTTP error codes.
