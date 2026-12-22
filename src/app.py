@@ -1,6 +1,7 @@
 """FastAPI HTTP service for DocSearch Lite."""
 
-from fastapi import FastAPI, HTTPException, Query, Request, UploadFile
+from fastapi import FastAPI, HTTPException, Query, Request
+from starlette.datastructures import UploadFile
 
 from src.bm25 import BM25Index
 from src.config import Settings, load_settings
